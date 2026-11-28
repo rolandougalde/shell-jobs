@@ -6,10 +6,11 @@ $version = PHP_VERSION;
 
 // Define the minimum patched version required for each minor branch
 $min_versions = [
-    '8.2' => '8.2.35',
-    '8.3' => '8.3.36',
-    '8.4' => '8.4.27',
-    '8.5' => '8.5.12',
+    '8.2' => '8.2.36',
+    '8.3' => '8.3.37',
+    '8.4' => '8.4.28',
+    '8.5' => '8.5.13',
+    '8.6' => '8.6.0',
 ];
 
 // Extract current major.minor branch (e.g., "8.3")
